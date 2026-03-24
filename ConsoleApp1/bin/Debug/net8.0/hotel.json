@@ -1,0 +1,22 @@
+[
+  {
+    "RoomNumber": 101,
+    "Area": 25.5,
+    "StatusValue": false
+  },
+  {
+    "RoomNumber": 103,
+    "Area": 12.6,
+    "StatusValue": false
+  },
+  {
+    "RoomNumber": 105,
+    "Area": 24.1,
+    "StatusValue": false
+  },
+  {
+    "RoomNumber": 107,
+    "Area": 0.0,
+    "StatusValue": false
+  }
+]
